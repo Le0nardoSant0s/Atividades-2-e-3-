@@ -1,0 +1,26 @@
+Frutas:
+- Carambola
+    R$: 10,00
+    Validade: 10/10/26
+    Estoque:10
+- Morango
+    R$: 9,20
+    Validade: 07/07/26
+    Estoque:9
+- Amora
+    R$: 3,00
+    Validade: 04/04/26
+    Estoque:8
+- Pêssego
+    R$: 7,00
+    Validade: 12/12/26
+    Estoque:7
+- Romã
+    R$: 12,00
+    Validade: 09/09/26
+    Estoque:6
+- Laranja
+    R$: 4,00
+    Validade: 06/06/26
+    Estoque:5
+

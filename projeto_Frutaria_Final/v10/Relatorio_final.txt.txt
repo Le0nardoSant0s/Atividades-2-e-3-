@@ -1,0 +1,11 @@
+- Em qual versão (v1 a v10) a fruta 2 ainda existia, mas já tinha o preço alterado da v2?
+R= Dá v2 até à v7
+
+- Qual era o fornecedor da fruta 5 na versão v8?
+R= Centro das Frutas
+
+- Quantas vezes vocês precisaram abrir 3 pastas diferentes ao mesmo tempo para conferir uma informação?
+R= Nenhuma
+
+- Descrevam a maior dificuldade de trabalhar no arquivo que o seu colega organizou na v8.
+R= só receber o arquivo

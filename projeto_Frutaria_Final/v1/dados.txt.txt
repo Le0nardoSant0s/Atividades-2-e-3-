@@ -1,0 +1,10 @@
+Frutas:
+- Carambola
+    R$: 10,00
+    Validade: 10/10/26
+- Morango
+    R$: 8,00
+    Validade: 07/07/26
+- Amora
+    R$: 3,00
+    Validade: 06/04/26

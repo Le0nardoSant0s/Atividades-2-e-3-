@@ -1,0 +1,6 @@
+CABEÇALHO: 
+LOGO DA EMPRESA - REVENDA AUTO VIP
+"Título: Loja de Carros"
+"O estilo da pagina fica em (css/style_css)"
+RODAPÉ: CONTATO (96) 9999-9999 - MACAPÁ/AP
+carros: 1. Gol, 2. Uno, 3. Civic

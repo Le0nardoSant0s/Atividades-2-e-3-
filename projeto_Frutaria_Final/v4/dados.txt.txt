@@ -1,0 +1,19 @@
+Frutas:
+- CARAMBOLA
+    R$: 10,00
+    Validade: 10/10/26
+- MORANGO
+    R$: 9,20
+    Validade: 07/07/26
+- AMORA
+    R$: 3,00
+    Validade: 04/04/26
+- PÊSSEGO
+    R$: 7,00
+    Validade: 12/12/26
+- ROMÃ
+    R$: 12,00
+    Validade: 09/09/26
+- LARANJA
+    R$: 4,00
+    Validade: 06/06/26
